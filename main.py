@@ -7,14 +7,14 @@ window.config(bg='#FFCCE5')
 window.geometry("300x300")
 
 #label-weight
-l_weight = Label(window, text="Enter Your Weight (kg)")
+l_weight = Label(window, text="Enter Your Weight (kg)",bg='#FF9999')
 l_weight.place(x=90, y=50)
 #entry-weight
 e_weight = Entry(window, width=10)
 e_weight.place(x=110, y=80)
 e_weight.focus()
 #label-height
-l_height = Label(window, text="Enter Your Height (cm)")
+l_height = Label(window, text="Enter Your Height (cm)",bg='#FF9999')
 l_height.place(x=90, y=110)
 #entry-height
 e_height = Entry(window, width=10)
